@@ -14,7 +14,7 @@ Based in Nantes, France.
 
 ## About
 
-I am a full-stack developer with **3 years of professional experience** building and modernizing internal applications around real business needs.
+I am a full-stack developer with **4 years of development experience**, including 3 years at LNA Santé and 1 year of independent projects. I build and modernize business applications around real needs.
 
 My core stack is **PHP and Laravel** on the backend, with **React and TypeScript** on the frontend. I work across the full delivery cycle: understanding the need, designing a pragmatic solution, implementing it, and supporting it after launch.
 
